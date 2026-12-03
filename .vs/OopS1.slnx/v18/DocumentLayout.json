@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\cSharp\\Projects\\OopS1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|f:\\csharp\\projects\\oops1\\oops1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|solutionrelative:oops1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|f:\\csharp\\projects\\oops1\\oops1\\practical\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|solutionrelative:oops1\\practical\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|f:\\csharp\\projects\\oops1\\oops1\\practical\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|solutionrelative:oops1\\practical\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|f:\\csharp\\projects\\oops1\\oops1\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|solutionrelative:oops1\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|f:\\csharp\\projects\\oops1\\oops1\\oop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7FA1636-37EC-1FC0-5D7D-04B291FF5840}|OopS1\\OopS1.csproj|solutionrelative:oops1\\oop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Practical\\Shipment.cs",
+              "RelativeDocumentMoniker": "OopS1\\Practical\\Shipment.cs",
+              "ToolTip": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Practical\\Shipment.cs",
+              "RelativeToolTip": "OopS1\\Practical\\Shipment.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwHsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T19:06:32.208Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Practical\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "OopS1\\Practical\\DeliveryAddress.cs",
+              "ToolTip": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Practical\\DeliveryAddress.cs",
+              "RelativeToolTip": "OopS1\\Practical\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T16:40:47.271Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Shipment.cs",
+              "RelativeDocumentMoniker": "OopS1\\Shipment.cs",
+              "ToolTip": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Shipment.cs",
+              "RelativeToolTip": "OopS1\\Shipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T16:27:00.408Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Oop.cs",
+              "DocumentMoniker": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Oop.cs",
+              "RelativeDocumentMoniker": "OopS1\\Oop.cs",
+              "ToolTip": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Oop.cs",
+              "RelativeToolTip": "OopS1\\Oop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T16:24:00.225Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Program.cs",
+              "RelativeDocumentMoniker": "OopS1\\Program.cs",
+              "ToolTip": "F:\\cSharp\\Projects\\OopS1\\OopS1\\Program.cs",
+              "RelativeToolTip": "OopS1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwDYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:45:52.447Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
